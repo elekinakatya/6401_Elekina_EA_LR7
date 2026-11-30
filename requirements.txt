@@ -1,0 +1,5 @@
+pandas==3.0.1
+matplotlib==3.10.7
+notebook==7.4.7
+dvc==3.63.0
+pathspec==0.12.1
